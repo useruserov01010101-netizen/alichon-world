@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ALICHON WORLD — LEGENDARY</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* Задний фон — крутая картинка из майна */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://minecraft.net/etc.clientlibs/minecraft/clientlibs/main/resources/gui/background/main.png');
+            background-size: cover;
+            background-attachment: fixed;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+        }
+
+        .main-card {
+            margin-top: 100px;
+            background: rgba(0, 0, 0, 0.8);
+            border: 3px solid #ff4e50;
+            display: inline-block;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 0 50px #ff4e50;
+            animation: fadeIn 2s; /* Анимация появления */
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 60px;
+            margin: 0;
+            background: linear-gradient(to right, #ff4e50, #f9d423);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        .btn {
+            display: block;
+            width: 280px;
+            margin: 25px auto;
+            padding: 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 22px;
+            border-radius: 50px;
+            transition: 0.4s;
+            text-transform: uppercase;
+        }
+
+        .btn-play {
+            background: #55ff55;
+            color: black;
+            box-shadow: 0 0 20px rgba(85, 255, 85, 0.5);
+        }
+
+        .btn-donate {
+            background: transparent;
+            border: 2px solid #ff4e50;
+        }
+
+        .btn:hover {
+            transform: scale(1.1) rotate(2deg); /* Кнопка крутится при наведении! */
+            box-shadow: 0 0 30px #ffffff;
+        }
+
+        .ip-box {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #00fbff;
+            text-shadow: 0 0 15px #00fbff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <h1>ALICHON WORLD</h1>
+        <p style="letter-spacing: 3px; color: #aaa;">ЛУЧШАЯ АНАРХИЯ В МИРЕ</p>
+        
+        <hr style="border: 1px solid #333; margin: 20px 0;">
+
+        <a href="https://aternos.org/go/" class="btn btn-play">НАЧАТЬ ИГРАТЬ</a>
+        <a href="#" class="btn btn-donate" onclick="alert('Свяжись с Аличоном для покупки доната!')">ДОНАТ-МАГАЗИН</a>
+
+        <div class="ip-box">IP: Admin1593.aternos.me</div>
+        
+        <div style="margin-top: 40px; color: #555;">
+            Онлайн: 250/500 | Версия 1.16+
+        </div>
+    </div>
+
+</body>
+</html>
